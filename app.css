@@ -1249,3 +1249,9 @@ ol.hint{padding-inline-start:20px}
 /* حساب کسب‌وکار */
 .bizk{margin:6px 0 0}
 .bizt{font-size:11px;padding:1px 7px;border-radius:8px;background:rgb(255 255 255/.18);vertical-align:middle}
+
+.catdet{margin-top:10px}
+.catdet .cdh{display:flex;align-items:center;gap:10px}
+.catdet .cdh .chip{min-height:34px;padding:4px 12px;font-size:13px}
+.catdet .stats{margin-top:8px}
+.catdet>.ghost{margin-top:10px;width:100%}

@@ -1255,3 +1255,7 @@ ol.hint{padding-inline-start:20px}
 .catdet .cdh .chip{min-height:34px;padding:4px 12px;font-size:13px}
 .catdet .stats{margin-top:8px}
 .catdet>.ghost{margin-top:10px;width:100%}
+.rsbox b{display:block;margin-top:4px}
+.rsbox p{margin:2px 0 8px;color:var(--mute);font-size:13.5px;line-height:1.8}
+.rsacc{margin-top:12px}
+.rsacc small{display:block;margin-top:4px}

@@ -1260,28 +1260,3 @@ ol.hint{padding-inline-start:20px}
 .rsacc{margin-top:12px}
 .rsacc small{display:block;margin-top:4px}
 
-/* صورت‌حساب چاپی (پی‌دی‌اف): روی صفحه پنهان، در چاپ فقط همین */
-#printout{display:none}
-@media print{
-  @page{size:A4;margin:12mm}
-  :root,html{color-scheme:light!important}
-  html,body{background:#fff!important;color:#000!important;min-height:0}
-  body::before,body::after{display:none!important}
-  body>*:not(#printout){display:none!important}
-  #printout{display:block;font:10pt/1.55 Vazirmatn,Tahoma,"SF Arabic",sans-serif;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  #printout h1{font-size:16pt;margin:0 0 8px}
-  #printout table{width:100%;border-collapse:collapse}
-  #printout .pinfo{width:auto;margin-bottom:8px}
-  #printout .pinfo th{text-align:right;font-weight:600;color:#444;padding:1px 0 1px 14px}
-  #printout .psum td{border:1px solid #bbb;padding:5px 8px;color:#444;font-size:9pt;width:25%}
-  #printout .psum b{display:block;color:#000;font-size:11pt}
-  #printout .punit{margin:6px 0 4px;color:#555;font-size:9pt}
-  #printout .ptx th,#printout .ptx td{border:1px solid #bbb;padding:3px 5px;text-align:right;vertical-align:top}
-  #printout .ptx thead th,#printout .ptx tfoot th{background:#eee}
-  #printout .ptx thead{display:table-header-group}
-  #printout .ptx tfoot{display:table-row-group}
-  #printout .ptx tr{break-inside:avoid}
-  #printout .ptx .n{text-align:left;white-space:nowrap;font-variant-numeric:tabular-nums}
-  #printout .ptx small{display:block;color:#666;font-size:8.5pt}
-  #printout .pfoot{margin-top:10px;color:#666;font-size:8.5pt}
-}
